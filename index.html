@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Capitalize_My_Web</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#">𝐁𝐨𝐥𝐝𝐓𝐞𝐱𝐭<span class="text-primary">--My--Web</span></a>
+      </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container text-center my-5">
+      <h1 class="fw-bold mb-4">𝐁𝐨𝐥𝐝 𝐓𝐞𝐱𝐭 𝐆𝐞𝐧𝐞𝐫𝐚𝐭𝐨𝐫</h1>
+      <p class="lead mb-4">Type your text below and transform it in creative ways!</p>
+
+      <div class="mb-4">
+        <textarea id="userText" class="form-control shadow-sm" rows="5" placeholder="Write something here..."></textarea>
+      </div>
+
+      <div class="d-flex flex-wrap justify-content-center gap-2 mb-4">
+        <button class="btn btn-outline-dark" onclick="lowercase()">Small Text</button>
+        <button class="btn btn-outline-dark" onclick="uppercase()">Small Caps</button>
+        <button class="btn btn-outline-dark" onclick="capitilize()">Capitalize</button>
+        <button class="btn btn-outline-dark" onclick="italic()">Italic</button>
+        <button class="btn btn-outline-dark" onclick="bold()">Bold</button>
+        <button class="btn btn-outline-dark" onclick="makeSansSerif()">Bold Italics (Sans Serif)</button>
+        <button class="btn btn-outline-dark" onclick="makeBoldCursive()">Bold Cursive</button>
+        <button class="btn btn-outline-dark" onclick="makeUpsideDown()">Upside Down</button>
+        <button class="btn btn-outline-dark" onclick="makeUpsideDown1()">Upside Down (Reverse)</button>
+      </div>
+
+      <div class="output-box p-4 shadow-sm rounded">
+        <p id="output" class="fs-4 fw-semibold"></p>
+      </div>
+
+      <button class="btn btn-primary mt-3" onclick="copyText()">Copy Text</button>
+    </main>
+
+    <!-- Footer -->
+<footer class="bg-dark text-white text-center py-3 mt-5">
+  <p class="mb-0">© 2025 <strong>𝐁𝐨𝐥𝐝𝐓𝐞𝐱𝐭--My--Web</strong> | Made with <strong>FATIMA_SHEIKH ❤️</strong> using JavaScript & Bootstrap</p>
+</footer>
+
+
+    <script src="app.js"></script>
+  </body>
+</html>
